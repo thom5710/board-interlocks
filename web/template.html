@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Board interlocks: S&amp;P 500 companies linked by shared directors</title>
+<style>
+  :root {
+    --surface: #ffffff; --panel: #f7f7f7; --border: #e2e2e2;
+    --text: #191919; --muted: #666666; --accent: #257de0;
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font: 14px/1.45 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+         color: var(--text); background: var(--surface); }
+  header { padding: 14px 20px 10px; border-bottom: 1px solid var(--border); }
+  h1 { font-size: 18px; margin: 0 0 4px; font-weight: 600; }
+  header p { margin: 0; color: var(--muted); max-width: 900px; }
+  main { display: flex; height: calc(100vh - 86px); }
+  #graph { flex: 1; min-width: 0; }
+  aside { width: 340px; border-left: 1px solid var(--border); background: var(--panel);
+          padding: 14px 16px; overflow-y: auto; }
+  input[type=search] { width: 100%; padding: 7px 9px; border: 1px solid var(--border);
+          border-radius: 6px; font: inherit; background: #fff; }
+  .legend { margin: 14px 0; }
+  .legend div { display: flex; align-items: center; gap: 8px; margin: 3px 0; color: var(--text); }
+  .dot { width: 10px; height: 10px; border-radius: 50%; flex: none; }
+  .hint { color: var(--muted); font-size: 13px; }
+  #detail h2 { font-size: 16px; margin: 16px 0 2px; }
+  #detail .meta { color: var(--muted); margin-bottom: 10px; }
+  #detail ul { padding-left: 18px; margin: 6px 0; }
+  #detail li { margin: 4px 0; }
+  #detail .boards { color: var(--muted); }
+  footer { color: var(--muted); font-size: 12px; margin-top: 18px; }
+  @media (max-width: 760px) { main { flex-direction: column; height: auto; }
+    #graph { height: 70vh; } aside { width: auto; border-left: 0; border-top: 1px solid var(--border); } }
+</style>
+</head>
+<body>
+<header>
+  <h1>How S&amp;P 500 companies are linked through shared directors</h1>
+  <p>Each dot is a company; a line means at least one person sits on both boards. Dot size shows how often a
+     company sits on the shortest path between two others. Financial companies are left out.
+     Source: SEC Forms 3/4/5, __WINDOW__.</p>
+</header>
+<main>
+  <div id="graph" role="img" aria-label="Network map of companies linked by shared directors"></div>
+  <aside>
+    <input id="search" type="search" placeholder="Find a company or ticker" list="names" aria-label="Find a company">
+    <datalist id="names"></datalist>
+    <div class="legend" id="legend"></div>
+    <div id="detail"><p class="hint">Hover or click a company to see who links it to other boards.</p></div>
+    <footer>__STATS__<br>Built with Gephi Toolkit (layout) and sigma.js (this page).
+      <a href="https://github.com/thom5710/board-interlocks">Code and method</a>.</footer>
+  </aside>
+</main>
+<script src="vendor/graphology.umd.min.js"></script>
+<script src="vendor/sigma.min.js"></script>
+<script>
+const DATA = __DATA__;
+const graph = new graphology.Graph({ type: "undirected" });
+DATA.nodes.forEach(n => graph.addNode(n.id, n));
+DATA.edges.forEach(e => graph.addEdge(e.s, e.t, { size: e.size, color: "#d4d4d4", weight: e.w }));
+
+const legend = document.getElementById("legend");
+DATA.legend.forEach(([label, color]) => {
+  const row = document.createElement("div");
+  row.innerHTML = `<span class="dot" style="background:${color}"></span>${label}`;
+  legend.appendChild(row);
+});
+const list = document.getElementById("names");
+DATA.nodes.forEach(n => { const o = document.createElement("option"); o.value = `${n.company} (${n.label})`; list.appendChild(o); });
+
+let focus = null;
+const renderer = new Sigma(graph, document.getElementById("graph"), {
+  labelRenderedSizeThreshold: 9, labelFont: "system-ui, sans-serif", labelSize: 12,
+  labelColor: { color: "#191919" }, defaultEdgeColor: "#d4d4d4", zIndex: true,
+  nodeReducer: (node, d) => {
+    if (!focus) return d;
+    if (node === focus || graph.areNeighbors(node, focus)) return { ...d, zIndex: 1, forceLabel: true };
+    return { ...d, color: "#ececec", label: "", zIndex: 0 };
+  },
+  edgeReducer: (edge, d) => {
+    if (!focus) return d;
+    return graph.hasExtremity(edge, focus) ? { ...d, color: "#7a7a7a", zIndex: 1 } : { ...d, hidden: true };
+  },
+});
+
+const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+function show(node) {
+  focus = node; renderer.refresh();
+  const el = document.getElementById("detail");
+  if (!node) { el.innerHTML = '<p class="hint">Hover or click a company to see who links it to other boards.</p>'; return; }
+  const n = graph.getNodeAttributes(node);
+  const people = (DATA.linkers[node] || []).map(p =>
+    `<li>${esc(p.name)} <span class="boards">also on ${esc(p.others.join(", "))}</span></li>`).join("");
+  el.innerHTML = `<h2>${esc(n.company)}</h2>
+    <div class="meta">${esc(n.label)} · ${esc(n.sector)} · linked to ${graph.degree(node)} companies</div>
+    ${people ? `<strong>Directors who link it</strong><ul>${people}</ul>` : ""}`;
+}
+let pinned = null;
+renderer.on("enterNode", ({ node }) => { if (!pinned) show(node); });
+renderer.on("leaveNode", () => { if (!pinned) show(null); });
+renderer.on("clickNode", ({ node }) => { pinned = node; show(node); });
+renderer.on("clickStage", () => { pinned = null; show(null); });
+
+document.getElementById("search").addEventListener("change", ev => {
+  const q = ev.target.value.toLowerCase();
+  const hit = DATA.nodes.find(n => `${n.company} (${n.label})`.toLowerCase() === q
+    || n.label.toLowerCase() === q || n.company.toLowerCase() === q);
+  if (!hit) return;
+  pinned = hit.id; show(hit.id);
+  const pos = renderer.getNodeDisplayData(hit.id);
+  renderer.getCamera().animate({ x: pos.x, y: pos.y, ratio: 0.35 }, { duration: 500 });
+});
+</script>
+</body>
+</html>

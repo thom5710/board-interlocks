@@ -4,6 +4,7 @@ duckdb>=1.1
 networkx>=3.3
 scipy>=1.13
 matplotlib>=3.8
+pillow>=10
 requests>=2.32
 lxml>=5.2
 pytest>=8.0

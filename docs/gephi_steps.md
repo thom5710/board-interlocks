@@ -1,24 +1,29 @@
-# Gephi steps (Gephi 0.10+)
+# Gephi
 
-Do these once with the real data and save the project as `outputs/gephi/board_interlocks.gephi`.
+The map is made with the Gephi Toolkit, which is the engine inside the Gephi app, so it can be rebuilt with one command after each data refresh:
 
-## Company network
-1. **File > Open** `outputs/gephi/company_network.gexf`, graph type Undirected. Attributes (ticker, sector, betweenness, community...) come in with the nodes.
-2. **Statistics:** run Modularity (resolution 1.0, use weights) and compare to the `community` column from Python. They should mostly agree; differences are normal because Louvain is randomized.
-3. **Filter (optional):** Topology > Giant Component, to map the main cluster. Note in the README how many companies sit outside it.
-4. **Layout:** ForceAtlas2 with LinLog mode on, Prevent Overlap on near the end, Scaling ~10. Run until stable.
-5. **Appearance:**
-   - Node color: Partition > sector (or Modularity Class; make one image of each and keep the clearer one).
-   - Node size: Ranking > betweenness, 5 to 40.
-   - Edge thickness: weight.
-   - Labels: ticker, shown only for the top ~25 by betweenness (Label size by betweenness, then hide small ones).
-6. **Export the image:** Preview > PNG at 4000 px wide to `outputs/figures/network_gephi.png`.
-7. **Interactive web version:** Tools > Plugins > install *SigmaExporter*, then File > Export > Sigma.js template to `outputs/gephi/web/`. Publish that folder with GitHub Pages and link it in the README.
+```bash
+make render
+```
 
-## Director network
-Open `director_network.gexf` (people on 2+ boards only). Size by n_boards, color by Modularity Class, label the top ~15 by betweenness. Use it to show the "connectors" who create most links.
+`scripts/render.py` downloads the toolkit from Maven Central the first time (checksum checked) and runs `gephi/RenderNetwork.java`, which:
 
-## What to look for
-- Whether communities follow sectors (the baseline says how much more than chance).
-- Bridge companies: high betweenness, often with modest degree.
-- How many links trace back to a handful of people with 3+ boards.
+1. Imports `outputs/gephi/company_network.gexf` and drops companies with no shared directors.
+2. Runs Modularity with edge weights (resolution 1.0).
+3. Runs ForceAtlas2 in LinLog mode (scaling 10, gravity 1, Barnes-Hut on) for 3,000 rounds, then 500 more with Prevent Overlap.
+4. Colors companies by GICS sector (the seven largest sectors get colors, the rest gray) and sizes them by betweenness.
+5. Labels the top 25 by betweenness and exports a 3600 px PNG, a laid-out GEXF and a `.gephi` project file.
+
+The same steps run on the director network (people on two or more boards), colored by the number of boards they hold.
+
+## Opening it in the Gephi app
+
+`outputs/gephi/company_network.gephi` opens in Gephi 0.10+ with the layout and colors in place, if I want to adjust anything by hand. Good things to look at there:
+
+- Whether communities (Statistics > Modularity, then color by Modularity Class) follow sectors.
+- Bridge companies: high betweenness, often with only a few links.
+- How many links trace back to a handful of people with three or more boards.
+
+## Web version
+
+`render.py` also writes `docs/network/index.html`, a sigma.js page built from the Gephi layout. It has search and a side panel listing the directors behind each link. GitHub Pages serves it from the `docs/` folder.
