@@ -1,0 +1,17 @@
+# Raw and intermediate data are rebuilt by the pull scripts; never commit them.
+data/raw/*
+data/interim/*
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+*.duckdb
+*.duckdb.wal
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
+.venv/
+.env
+.DS_Store
+
+# Personal planning notes, kept out of the public repo
+_private/
+SCOPE.md
