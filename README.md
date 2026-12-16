@@ -1,5 +1,7 @@
 # Board interlocks: how large U.S. companies are linked through shared directors
 
+![S&P 500 boards share directors with their own industry far more than chance](outputs/figures/headline_card.png)
+
 ## 1. The question
 
 How tightly are large U.S. companies linked through shared directors, which companies and people sit at the center of that web, and is it tighter than you'd expect by chance?
