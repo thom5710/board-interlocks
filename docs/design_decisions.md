@@ -10,9 +10,9 @@ The usual way to study board interlocks is to read proxy statements and match na
 
 Directors get a stock grant every year, and each grant means a Form 4. So a sitting director should show up at least once a year. I count a seat if the person's latest filing for that company is within 15 months of the newest filing in the data: a year plus some slack for when grants land. My first plan was 24 months, but I'm pulling exactly 24 months of filings, so that rule would never drop anyone.
 
-## Leaving out financial companies
+## The company set
 
-I left out banks and the rest of the financial sector. A company is out if it's in the GICS Financials sector, or if its SEC industry code (SIC) marks it as a bank, lender or broker (6000 to 6299, or 6712 for bank holding companies). The SIC test is a backstop in case GICS files a lender somewhere else. I first used the whole 6000 to 6799 range, but that also caught the big health insurers, whose SIC code is 6324 (health plans). They're Health Care companies, not financial institutions, so I narrowed the SIC test to banking and lending. REITs and real estate companies stay in for the same reason. The filter runs before anything is saved, and the repo only keeps counts of what was removed, not names. That leaves 423 of the 500 companies in the index.
+The set is the S&P 500 without its financial companies: anything in the GICS Financials sector, or with an SEC industry code (SIC) of 6000 to 6299 or 6712. The SIC test catches anything GICS files elsewhere. The wider 6000 to 6799 range would also have caught the big health insurers (SIC 6324, health plans), which GICS treats as Health Care, so I used the narrower one. REITs and real estate companies stay in. That leaves 423 of the 500.
 
 ## The random baseline
 
