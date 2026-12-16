@@ -12,7 +12,7 @@ Directors get a stock grant every year, and each grant means a Form 4. So a sitt
 
 ## Leaving out financial companies
 
-I left out banks and the rest of the financial sector. A company is out if it's in the GICS Financials sector or has a SIC code from 6000 to 6799. Using both tests catches cases where one of them is out of date. REITs and real estate companies stay in because they aren't financial institutions. The filter runs before anything is saved, and the repo only keeps counts of what was removed, not names. That still leaves about 430 companies.
+I left out banks and the rest of the financial sector. A company is out if it's in the GICS Financials sector, or if its SEC industry code (SIC) marks it as a bank, lender or broker (6000 to 6299, or 6712 for bank holding companies). The SIC test is a backstop in case GICS files a lender somewhere else. I first used the whole 6000 to 6799 range, but that also caught the big health insurers, whose SIC code is 6324 (health plans). They're Health Care companies, not financial institutions, so I narrowed the SIC test to banking and lending. REITs and real estate companies stay in for the same reason. The filter runs before anything is saved, and the repo only keeps counts of what was removed, not names. That leaves 417 of the 500 companies in the index.
 
 ## The random baseline
 

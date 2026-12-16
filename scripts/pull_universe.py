@@ -3,7 +3,8 @@
 Steps
 1. Read a public snapshot of S&P 500 constituents (ticker, name, GICS sector, CIK).
 2. Look up each company's SIC code from EDGAR's submissions API.
-3. Drop any company that is GICS Financials OR SIC 6000-6799 (see config.py).
+3. Drop any company that is GICS Financials OR has a bank/lender SIC code
+   (6000-6299 or 6712; see config.py).
 4. Write only the kept companies to data/reference/. Excluded companies are
    reported as counts by reason, never by name, so no bank name lands on disk.
 
@@ -84,8 +85,8 @@ def apply_exclusion(df: pd.DataFrame) -> tuple[pd.DataFrame, dict]:
         "excluded_total": int(df["excluded"].sum()),
         "excluded_by_reason": df.loc[df["excluded"], "reason"].value_counts().to_dict(),
         "missing_sic_after_lookup": int(kept["sic"].isna().sum()),
-        "rule": "drop if GICS sector == Financials OR SIC in 6000-6799 "
-        "(real estate 6500-6553 and REITs 6798 allowed)",
+        "rule": "drop if GICS sector == Financials OR SIC in 6000-6299 or 6712 "
+        "(banks, lenders, brokers, bank holding companies)",
     }
     return kept, summary
 

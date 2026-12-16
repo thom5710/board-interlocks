@@ -1,0 +1,12 @@
+{
+  "constituents_in_snapshot": 500,
+  "kept": 423,
+  "excluded_total": 77,
+  "excluded_by_reason": {
+    "gics_financials": 77
+  },
+  "missing_sic_after_lookup": 0,
+  "rule": "drop if GICS sector == Financials OR SIC in 6000-6299 or 6712 (banks, lenders, brokers, bank holding companies)",
+  "snapshot_date": "20261215",
+  "source": "https://en.wikipedia.org/wiki/List_of_S%26P_500_companies"
+}

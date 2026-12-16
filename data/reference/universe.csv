@@ -1,0 +1,424 @@
+ticker,company,gics_sector,gics_sub_industry,cik,sic
+A,Agilent Technologies,Health Care,Life Sciences Tools & Services,1090872,3826
+AAPL,Apple Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",320193,3571
+ABBV,AbbVie,Health Care,Biotechnology,1551152,2834
+ABNB,Airbnb,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1559720,7340
+ABT,Abbott Laboratories,Health Care,Health Care Equipment,1800,2834
+ACN,Accenture,Information Technology,IT Consulting & Other Services,1467373,7389
+ADBE,Adobe Inc.,Information Technology,Application Software,796343,7372
+ADI,Analog Devices,Information Technology,Semiconductors,6281,3674
+ADM,Archer Daniels Midland,Consumer Staples,Agricultural Products & Services,7084,2070
+ADP,Automatic Data Processing,Industrials,Human Resource & Employment Services,8670,7374
+ADSK,Autodesk,Information Technology,Application Software,769397,7372
+AEE,Ameren,Utilities,Multi-Utilities,1002910,4931
+AEP,American Electric Power,Utilities,Electric Utilities,4904,4911
+AKAM,Akamai Technologies,Information Technology,Internet Services & Infrastructure,1086222,7389
+ALB,Albemarle Corporation,Materials,Specialty Chemicals,915913,2821
+ALGN,Align Technology,Health Care,Health Care Supplies,1097149,3842
+ALLE,Allegion,Industrials,Building Products,1579241,7381
+AMAT,Applied Materials,Information Technology,Semiconductor Materials & Equipment,6951,3674
+AMCR,Amcor,Materials,Paper & Plastic Packaging Products & Materials,1748790,3990
+AMD,Advanced Micro Devices,Information Technology,Semiconductors,2488,3674
+AME,Ametek,Industrials,Electrical Components & Equipment,1037868,3823
+AMGN,Amgen,Health Care,Biotechnology,318154,2836
+AMT,American Tower,Real Estate,Telecom Tower REITs,1053507,6798
+AMZN,Amazon,Consumer Discretionary,Broadline Retail,1018724,5961
+ANET,Arista Networks,Information Technology,Communications Equipment,1596532,3576
+AOS,A. O. Smith,Industrials,Building Products,91142,3630
+APA,APA Corporation,Energy,Oil & Gas Exploration & Production,1841666,1311
+APD,Air Products,Materials,Industrial Gases,2969,2810
+APH,Amphenol,Information Technology,Electronic Components,820313,3678
+APP,AppLovin,Communication Services,Advertising,1751008,7370
+APTV,Aptiv,Consumer Discretionary,Automotive Parts & Equipment,1521332,3714
+ARE,Alexandria Real Estate Equities,Real Estate,Office REITs,1035443,6798
+ATO,Atmos Energy,Utilities,Gas Utilities,731802,4924
+AVGO,Broadcom,Information Technology,Semiconductors,1730168,3674
+AVY,Avery Dennison,Materials,Paper & Plastic Packaging Products & Materials,8818,2670
+AWK,American Water Works,Utilities,Water Utilities,1410636,4941
+AXON,Axon Enterprise,Industrials,Aerospace & Defense,1069183,3480
+AZO,AutoZone,Consumer Discretionary,Automotive Retail,866787,5531
+BA,Boeing,Industrials,Aerospace & Defense,12927,3721
+BALL,Ball Corporation,Materials,"Metal, Glass & Plastic Containers",9389,3411
+BAX,Baxter International,Health Care,Health Care Equipment,10456,3841
+BBY,Best Buy,Consumer Discretionary,Computer & Electronics Retail,764478,5731
+BDX,Becton Dickinson,Health Care,Health Care Equipment,10795,3841
+BE,Bloom Energy,Industrials,Electrical Components & Equipment,1664703,3620
+BF.B,Brown–Forman,Consumer Staples,Distillers & Vintners,14693,2080
+BG,Bunge Global,Consumer Staples,Agricultural Products & Services,1996862,2070
+BIIB,Biogen,Health Care,Biotechnology,875045,2836
+BKNG,Booking Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1075531,4700
+BKR,Baker Hughes,Energy,Oil & Gas Equipment & Services,1701605,3533
+BMY,Bristol Myers Squibb,Health Care,Pharmaceuticals,14272,2834
+BR,Broadridge Financial Solutions,Industrials,Data Processing & Outsourced Services,1383312,7389
+BSX,Boston Scientific,Health Care,Health Care Equipment,885725,3841
+BXP,"BXP, Inc.",Real Estate,Office REITs,1037540,6798
+CAH,Cardinal Health,Health Care,Health Care Distributors,721371,5122
+CARR,Carrier Global,Industrials,Building Products,1783180,3585
+CASY,Casey's,Consumer Staples,Food Retail,726958,5500
+CAT,Caterpillar Inc.,Industrials,Construction Machinery & Heavy Transportation Equipment,18230,3531
+CBRE,CBRE Group,Real Estate,Real Estate Services,1138118,6500
+CCI,Crown Castle,Real Estate,Telecom Tower REITs,1051470,6798
+CCL,Carnival Corporation,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",815097,4400
+CDNS,Cadence Design Systems,Information Technology,Application Software,813672,7372
+CDW,CDW Corporation,Information Technology,Technology Distributors,1402057,5961
+CEG,Constellation Energy,Utilities,Electric Utilities,1868275,4911
+CF,CF Industries,Materials,Fertilizers & Agricultural Chemicals,1324404,2870
+CHD,Church & Dwight,Consumer Staples,Household Products,313927,2840
+CHRW,C.H. Robinson,Industrials,Air Freight & Logistics,1043277,4731
+CHTR,Charter Communications,Communication Services,Cable & Satellite,1091667,4841
+CI,Cigna,Health Care,Health Care Services,1739940,6324
+CIEN,Ciena,Information Technology,Communications Equipment,936395,3661
+CL,Colgate-Palmolive,Consumer Staples,Household Products,21665,2844
+CLX,Clorox,Consumer Staples,Household Products,21076,2842
+CMCSA,Comcast,Communication Services,Cable & Satellite,1166691,4841
+CMG,Chipotle Mexican Grill,Consumer Discretionary,Restaurants,1058090,5812
+CMI,Cummins,Industrials,Construction Machinery & Heavy Transportation Equipment,26172,3510
+CMS,CMS Energy,Utilities,Multi-Utilities,811156,4931
+CNC,Centene Corporation,Health Care,Managed Health Care,1071739,6324
+CNP,CenterPoint Energy,Utilities,Multi-Utilities,1130310,4911
+COHR,Coherent Corp.,Information Technology,Electronic Components,820318,3827
+COO,Cooper Companies (The),Health Care,Health Care Supplies,711404,3851
+COP,ConocoPhillips,Energy,Oil & Gas Exploration & Production,1163165,2911
+COR,Cencora,Health Care,Health Care Distributors,1140859,5122
+COST,Costco,Consumer Staples,Consumer Staples Merchandise Retail,909832,5331
+CPRT,Copart,Industrials,Diversified Support Services,900075,5500
+CPT,Camden Property Trust,Real Estate,Multi-Family Residential REITs,906345,6798
+CRH,CRH plc,Materials,Construction Materials,849395,3241
+CRL,Charles River Laboratories,Health Care,Life Sciences Tools & Services,1100682,8731
+CRM,Salesforce,Information Technology,Application Software,1108524,7372
+CRWD,CrowdStrike,Information Technology,Systems Software,1535527,7372
+CSCO,Cisco,Information Technology,Communications Equipment,858877,3576
+CSGP,CoStar Group,Real Estate,Real Estate Services,1057352,7389
+CSX,CSX Corporation,Industrials,Rail Transportation,277948,4011
+CTAS,Cintas,Industrials,Diversified Support Services,723254,2320
+CTSH,Cognizant,Information Technology,IT Consulting & Other Services,1058290,7371
+CVNA,Carvana,Consumer Discretionary,Automotive Retail,1690820,5500
+CVS,CVS Health,Health Care,Health Care Services,64803,5912
+CVX,Chevron Corporation,Energy,Integrated Oil & Gas,93410,2911
+D,Dominion Energy,Utilities,Multi-Utilities,715957,4911
+DAL,Delta Air Lines,Industrials,Passenger Airlines,27904,4512
+DASH,DoorDash,Consumer Discretionary,Specialized Consumer Services,1792789,7389
+DD,DuPont,Industrials,Industrial Conglomerates,1666700,2821
+DDOG,Datadog,Information Technology,Application Software,1561550,7372
+DE,Deere & Company,Industrials,Agricultural & Farm Machinery,315189,3523
+DECK,Deckers Brands,Consumer Discretionary,Footwear,910521,3021
+DELL,Dell Technologies,Information Technology,"Technology Hardware, Storage & Peripherals",1571996,3571
+DG,Dollar General,Consumer Staples,Consumer Staples Merchandise Retail,29534,5331
+DGX,Quest Diagnostics,Health Care,Health Care Services,1022079,8071
+DHI,D. R. Horton,Consumer Discretionary,Homebuilding,882184,1531
+DHR,Danaher Corporation,Health Care,Life Sciences Tools & Services,313616,3823
+DIS,Walt Disney Company (The),Communication Services,Movies & Entertainment,1744489,7990
+DLR,Digital Realty,Real Estate,Data Center REITs,1297996,6798
+DLTR,Dollar Tree,Consumer Staples,Consumer Staples Merchandise Retail,935703,5331
+DOC,Healthpeak Properties,Real Estate,Health Care REITs,765880,6798
+DOV,Dover Corporation,Industrials,Industrial Machinery & Supplies & Components,29905,3530
+DOW,Dow Inc.,Materials,Commodity Chemicals,1751788,2821
+DPZ,Domino's,Consumer Discretionary,Restaurants,1286681,5140
+DRI,Darden Restaurants,Consumer Discretionary,Restaurants,940944,5812
+DTE,DTE Energy,Utilities,Multi-Utilities,936340,4911
+DUK,Duke Energy,Utilities,Electric Utilities,1326160,4931
+DVA,DaVita,Health Care,Health Care Services,927066,8090
+DVN,Devon Energy,Energy,Oil & Gas Exploration & Production,1090012,1311
+DXCM,Dexcom,Health Care,Health Care Equipment,1093557,3841
+EBAY,eBay Inc.,Consumer Discretionary,Broadline Retail,1065088,7389
+ECHO,EchoStar,Communication Services,Wireless Telecommunication Services,1415404,4899
+ECL,Ecolab,Materials,Specialty Chemicals,31462,2840
+ED,Consolidated Edison,Utilities,Multi-Utilities,1047862,4931
+EFX,Equifax,Industrials,Research & Consulting Services,33185,7320
+EIX,Edison International,Utilities,Electric Utilities,827052,4911
+EL,Estée Lauder Companies (The),Consumer Staples,Personal Care Products,1001250,2844
+ELV,Elevance Health,Health Care,Managed Health Care,1156039,6324
+EME,Emcor,Industrials,Construction & Engineering,105634,1731
+EMR,Emerson Electric,Industrials,Electrical Components & Equipment,32604,3600
+EOG,EOG Resources,Energy,Oil & Gas Exploration & Production,821189,1311
+EQIX,Equinix,Real Estate,Data Center REITs,1101239,6798
+EQT,EQT Corporation,Energy,Oil & Gas Exploration & Production,33213,1311
+ES,Eversource Energy,Utilities,Electric Utilities,72741,4911
+ESS,Essex Property Trust,Real Estate,Multi-Family Residential REITs,920522,6798
+ETN,Eaton Corporation,Industrials,Electrical Components & Equipment,1551182,3590
+ETR,Entergy,Utilities,Electric Utilities,65984,4911
+EVRG,Evergy,Utilities,Electric Utilities,1711269,4931
+EW,Edwards Lifesciences,Health Care,Health Care Equipment,1099800,3842
+EXC,Exelon,Utilities,Electric Utilities,1109357,4931
+EXE,Expand Energy,Energy,Oil & Gas Exploration & Production,895126,1311
+EXPD,Expeditors International,Industrials,Air Freight & Logistics,746515,4731
+EXPE,Expedia Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1324424,4700
+EXR,Extra Space Storage,Real Estate,Self-Storage REITs,1289490,6798
+F,Ford Motor Company,Consumer Discretionary,Automobile Manufacturers,37996,3711
+FANG,Diamondback Energy,Energy,Oil & Gas Exploration & Production,1539838,1311
+FAST,Fastenal,Industrials,Trading Companies & Distributors,815556,5200
+FCX,Freeport-McMoRan,Materials,Copper,831259,1000
+FDX,FedEx,Industrials,Air Freight & Logistics,1048911,4513
+FDXF,FedEx Freight,Industrials,Cargo Ground Transportation,2082247,4513
+FE,FirstEnergy,Utilities,Electric Utilities,1031296,4911
+FERG,Ferguson Enterprises,Industrials,Trading Companies & Distributors,2011641,5070
+FFIV,"F5, Inc.",Information Technology,Communications Equipment,1048695,3576
+FICO,Fair Isaac,Information Technology,Application Software,814547,7389
+FIX,Comfort Systems USA,Industrials,Construction & Engineering,1035983,1731
+FLEX,Flex Ltd.,Information Technology,Electronic Manufacturing Services,866374,3672
+FOXA,Fox Corporation (Class A),Communication Services,Broadcasting,1754301,4833
+FRT,Federal Realty Investment Trust,Real Estate,Retail REITs,34903,6798
+FSLR,First Solar,Information Technology,Semiconductors,1274494,3674
+FTNT,Fortinet,Information Technology,Systems Software,1262039,3577
+FTV,Fortive,Industrials,Industrial Machinery & Supplies & Components,1659166,3823
+GD,General Dynamics,Industrials,Aerospace & Defense,40533,3730
+GDDY,GoDaddy,Information Technology,Internet Services & Infrastructure,1609711,7373
+GE,GE Aerospace,Industrials,Aerospace & Defense,40545,3600
+GEHC,GE HealthCare,Health Care,Health Care Equipment,1932393,3844
+GEN,Gen Digital,Information Technology,Systems Software,849399,7372
+GEV,GE Vernova,Industrials,Heavy Electrical Equipment,1996810,3600
+GILD,Gilead Sciences,Health Care,Biotechnology,882095,2836
+GIS,General Mills,Consumer Staples,Packaged Foods & Meats,40704,2040
+GLW,Corning Inc.,Information Technology,Electronic Components,24741,3357
+GM,General Motors,Consumer Discretionary,Automobile Manufacturers,1467858,3711
+GNRC,Generac,Industrials,Heavy Electrical Equipment,1474735,3621
+GOOGL,Alphabet Inc. (Class A),Communication Services,Interactive Media & Services,1652044,7370
+GPC,Genuine Parts Company,Consumer Discretionary,Distributors,40987,5013
+GRMN,Garmin,Consumer Discretionary,Consumer Electronics,1121788,3812
+GWW,W. W. Grainger,Industrials,Industrial Machinery & Supplies & Components,277135,5000
+HAL,Halliburton,Energy,Oil & Gas Equipment & Services,45012,1389
+HAS,Hasbro,Consumer Discretionary,Leisure Products,46080,3944
+HCA,HCA Healthcare,Health Care,Health Care Facilities,860730,8062
+HD,Home Depot (The),Consumer Discretionary,Home Improvement Retail,354950,5211
+HII,Huntington Ingalls Industries,Industrials,Aerospace & Defense,1501585,3730
+HLT,Hilton Worldwide,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1585689,7011
+HON,Honeywell Technologies,Industrials,Industrial Conglomerates,773840,3724
+HONA,Honeywell Aerospace,Industrials,Aerospace & Defense,2089271,3724
+HPE,Hewlett Packard Enterprise,Information Technology,"Technology Hardware, Storage & Peripherals",1645590,3570
+HPQ,HP Inc.,Information Technology,"Technology Hardware, Storage & Peripherals",47217,3570
+HRL,Hormel Foods,Consumer Staples,Packaged Foods & Meats,48465,2011
+HSIC,Henry Schein,Health Care,Health Care Distributors,1000228,5047
+HST,Host Hotels & Resorts,Real Estate,Hotel & Resort REITs,1070750,6798
+HSY,Hershey Company (The),Consumer Staples,Packaged Foods & Meats,47111,2060
+HUBB,Hubbell Incorporated,Industrials,Industrial Machinery & Supplies & Components,48898,3670
+HUM,Humana,Health Care,Managed Health Care,49071,6324
+HWM,Howmet Aerospace,Industrials,Aerospace & Defense,4281,3350
+IBM,IBM,Information Technology,IT Consulting & Other Services,51143,3570
+IDXX,Idexx Laboratories,Health Care,Health Care Equipment,874716,2835
+IEX,IDEX Corporation,Industrials,Industrial Machinery & Supplies & Components,832101,3561
+IFF,International Flavors & Fragrances,Materials,Specialty Chemicals,51253,2860
+ILMN,"Illumina, Inc.",Health Care,Life Sciences Tools & Services,1110803,3826
+INCY,Incyte,Health Care,Biotechnology,879169,8731
+INTC,Intel,Information Technology,Semiconductors,50863,3674
+INTU,Intuit,Information Technology,Application Software,896878,7372
+INVH,Invitation Homes,Real Estate,Single-Family Residential REITs,1687229,6510
+IP,International Paper,Materials,Paper & Plastic Packaging Products & Materials,51434,2621
+IQV,IQVIA,Health Care,Life Sciences Tools & Services,1478242,8731
+IR,Ingersoll Rand,Industrials,Industrial Machinery & Supplies & Components,1699150,3560
+IRM,Iron Mountain,Real Estate,Other Specialized REITs,1020569,6798
+ISRG,Intuitive Surgical,Health Care,Health Care Equipment,1035267,3842
+IT,Gartner,Information Technology,IT Consulting & Other Services,749251,8741
+ITW,Illinois Tool Works,Industrials,Industrial Machinery & Supplies & Components,49826,3560
+J,Jacobs Solutions,Industrials,Construction & Engineering,52988,1600
+JBHT,J.B. Hunt,Industrials,Cargo Ground Transportation,728535,4213
+JBL,Jabil,Information Technology,Electronic Manufacturing Services,898293,3672
+JCI,Johnson Controls,Industrials,Building Products,833444,3585
+JNJ,Johnson & Johnson,Health Care,Pharmaceuticals,200406,2834
+KDP,Keurig Dr Pepper,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,1418135,2080
+KEYS,Keysight Technologies,Information Technology,Electronic Equipment & Instruments,1601046,3823
+KHC,Kraft Heinz,Consumer Staples,Packaged Foods & Meats,1637459,2030
+KIM,Kimco Realty,Real Estate,Retail REITs,879101,6798
+KLAC,KLA Corporation,Information Technology,Semiconductor Materials & Equipment,319201,3827
+KMB,Kimberly-Clark,Consumer Staples,Household Products,55785,2670
+KMI,Kinder Morgan,Energy,Oil & Gas Storage & Transportation,1506307,4922
+KO,Coca-Cola Company (The),Consumer Staples,Soft Drinks & Non-alcoholic Beverages,21344,2080
+KR,Kroger,Consumer Staples,Food Retail,56873,5411
+LDOS,Leidos,Industrials,Diversified Support Services,1336920,7373
+LEN,Lennar,Consumer Discretionary,Homebuilding,920760,1520
+LH,Labcorp,Health Care,Health Care Services,920148,8071
+LHX,L3Harris,Industrials,Aerospace & Defense,202058,3812
+LII,Lennox International,Industrials,Building Products,1069202,3585
+LIN,Linde plc,Materials,Industrial Gases,1707925,2810
+LITE,Lumentum,Information Technology,Communications Equipment,1633978,3669
+LLY,Lilly (Eli),Health Care,Pharmaceuticals,59478,2834
+LMT,Lockheed Martin,Industrials,Aerospace & Defense,936468,3760
+LNT,Alliant Energy,Utilities,Electric Utilities,352541,4931
+LOW,Lowe's,Consumer Discretionary,Home Improvement Retail,60667,5211
+LRCX,Lam Research,Information Technology,Semiconductor Materials & Equipment,707549,3559
+LULU,Lululemon Athletica,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1397187,2300
+LUV,Southwest Airlines,Industrials,Passenger Airlines,92380,4512
+LVS,Las Vegas Sands,Consumer Discretionary,Casinos & Gaming,1300514,7011
+LYB,LyondellBasell,Materials,Specialty Chemicals,1489393,2860
+LYV,Live Nation Entertainment,Communication Services,Movies & Entertainment,1335258,7900
+MAA,Mid-America Apartment Communities,Real Estate,Multi-Family Residential REITs,912595,6798
+MAR,Marriott International,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1048286,7011
+MAS,Masco,Industrials,Building Products,62996,3430
+MCD,McDonald's,Consumer Discretionary,Restaurants,63908,5812
+MCHP,Microchip Technology,Information Technology,Semiconductors,827054,3674
+MCK,McKesson,Health Care,Health Care Distributors,927653,5122
+MDLZ,Mondelez International,Consumer Staples,Packaged Foods & Meats,1103982,2000
+MDT,Medtronic,Health Care,Health Care Equipment,1613103,3845
+META,Meta Platforms,Communication Services,Interactive Media & Services,1326801,7370
+MGM,MGM Resorts,Consumer Discretionary,Casinos & Gaming,789570,7011
+MKC,McCormick & Company,Consumer Staples,Packaged Foods & Meats,63754,2090
+MLM,Martin Marietta Materials,Materials,Construction Materials,916076,1400
+MMM,3M,Industrials,Industrial Conglomerates,66740,3841
+MNST,Monster Beverage,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,865752,2086
+MO,Altria,Consumer Staples,Tobacco,764180,2111
+MOS,Mosaic Company (The),Materials,Fertilizers & Agricultural Chemicals,1285785,2870
+MPC,Marathon Petroleum,Energy,Oil & Gas Refining & Marketing,1510295,2911
+MPWR,Monolithic Power Systems,Information Technology,Semiconductors,1280452,3674
+MRK,Merck & Co.,Health Care,Pharmaceuticals,310158,2834
+MRNA,Moderna,Health Care,Biotechnology,1682852,2836
+MRVL,Marvell Technology,Information Technology,Semiconductors,1835632,3674
+MSFT,Microsoft,Information Technology,Systems Software,789019,7372
+MSI,Motorola Solutions,Information Technology,Communications Equipment,68505,3663
+MTD,Mettler Toledo,Health Care,Life Sciences Tools & Services,1037646,3826
+MU,Micron Technology,Information Technology,Semiconductors,723125,3674
+NCLH,Norwegian Cruise Line Holdings,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",1513761,4400
+NDSN,Nordson Corporation,Industrials,Industrial Machinery & Supplies & Components,72331,3569
+NEE,NextEra Energy,Utilities,Multi-Utilities,753308,4911
+NEM,Newmont,Materials,Gold,1164727,1040
+NFLX,Netflix,Communication Services,Movies & Entertainment,1065280,7841
+NI,NiSource,Utilities,Multi-Utilities,1111711,4931
+NKE,"Nike, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",320187,3021
+NOC,Northrop Grumman,Industrials,Aerospace & Defense,1133421,3812
+NOW,ServiceNow,Information Technology,Systems Software,1373715,7372
+NRG,NRG Energy,Utilities,Independent Power Producers & Energy Traders,1013871,4911
+NSC,Norfolk Southern,Industrials,Rail Transportation,702165,4011
+NTAP,NetApp,Information Technology,"Technology Hardware, Storage & Peripherals",1002047,3572
+NUE,Nucor,Materials,Steel,73309,3312
+NVDA,Nvidia,Information Technology,Semiconductors,1045810,3674
+NVR,"NVR, Inc.",Consumer Discretionary,Homebuilding,906163,1531
+NWSA,News Corp (Class A),Communication Services,Publishing,1564708,2711
+NXPI,NXP Semiconductors,Information Technology,Semiconductors,1413447,3674
+O,Realty Income,Real Estate,Retail REITs,726728,6798
+ODFL,Old Dominion,Industrials,Cargo Ground Transportation,878927,4213
+OKE,Oneok,Energy,Oil & Gas Storage & Transportation,1039684,4923
+OKTA,"Okta, Inc.",Information Technology,Application Software,1660134,7372
+OMC,Omnicom Group,Communication Services,Advertising,29989,7311
+ON,ON Semiconductor,Information Technology,Semiconductors,1097864,3674
+ORCL,Oracle Corporation,Information Technology,Application Software,1341439,7372
+ORLY,O'Reilly Automotive,Consumer Discretionary,Automotive Retail,898173,5531
+OTIS,Otis Worldwide,Industrials,Industrial Machinery & Supplies & Components,1781335,3600
+OXY,Occidental Petroleum,Energy,Oil & Gas Exploration & Production,797468,1311
+P,Everpure,Information Technology,"Technology Hardware, Storage & Peripherals",1474432,3572
+PANW,Palo Alto Networks,Information Technology,Systems Software,1327567,3577
+PAYX,Paychex,Industrials,Human Resource & Employment Services,723531,8700
+PCAR,Paccar,Industrials,Construction Machinery & Heavy Transportation Equipment,75362,3711
+PCG,PG&E Corporation,Utilities,Multi-Utilities,1004980,4931
+PEG,Public Service Enterprise Group,Utilities,Electric Utilities,788784,4931
+PEP,PepsiCo,Consumer Staples,Soft Drinks & Non-alcoholic Beverages,77476,2080
+PFE,Pfizer,Health Care,Pharmaceuticals,78003,2834
+PG,Procter & Gamble,Consumer Staples,Personal Care Products,80424,2840
+PH,Parker Hannifin,Industrials,Industrial Machinery & Supplies & Components,76334,3490
+PHM,PulteGroup,Consumer Discretionary,Homebuilding,822416,1531
+PKG,Packaging Corporation of America,Materials,Paper & Plastic Packaging Products & Materials,75677,2650
+PLD,Prologis,Real Estate,Industrial REITs,1045609,6798
+PLTR,Palantir Technologies,Information Technology,Application Software,1321655,7372
+PM,Philip Morris International,Consumer Staples,Tobacco,1413329,2111
+PNR,Pentair,Industrials,Industrial Machinery & Supplies & Components,77360,3550
+PNW,Pinnacle West Capital,Utilities,Multi-Utilities,764622,4911
+PODD,Insulet Corporation,Health Care,Health Care Equipment,1145197,3841
+PPG,PPG Industries,Materials,Specialty Chemicals,79879,2851
+PPL,PPL Corporation,Utilities,Electric Utilities,922224,4911
+PSA,Public Storage,Real Estate,Self-Storage REITs,1393311,6798
+PSX,Phillips 66,Energy,Oil & Gas Refining & Marketing,1534701,2911
+PTC,PTC Inc.,Information Technology,Application Software,857005,7372
+PWR,Quanta Services,Industrials,Construction & Engineering,1050915,1731
+Q,Qnity Electronics,Information Technology,Semiconductor Materials & Equipment,2058873,3674
+QCOM,Qualcomm,Information Technology,Semiconductors,804328,3663
+RCL,Royal Caribbean Group,Consumer Discretionary,"Hotels, Resorts & Cruise Lines",884887,4400
+RDDT,Reddit,Communication Services,Interactive Media & Services,1713445,7374
+REG,Regency Centers,Real Estate,Retail REITs,910606,6798
+REGN,Regeneron Pharmaceuticals,Health Care,Biotechnology,872589,2834
+RL,Ralph Lauren Corporation,Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1037038,2320
+RMD,ResMed,Health Care,Health Care Equipment,943819,3841
+ROK,Rockwell Automation,Industrials,Electrical Components & Equipment,1024478,3829
+ROL,"Rollins, Inc.",Industrials,Environmental & Facilities Services,84839,7340
+ROP,Roper Technologies,Information Technology,Electronic Equipment & Instruments,882835,3823
+ROST,Ross Stores,Consumer Discretionary,Apparel Retail,745732,5651
+RSG,Republic Services,Industrials,Environmental & Facilities Services,1060391,4953
+RTX,RTX Corporation,Industrials,Aerospace & Defense,101829,3724
+RVTY,Revvity,Health Care,Health Care Equipment,31791,3826
+SBAC,SBA Communications,Real Estate,Telecom Tower REITs,1034054,6798
+SBUX,Starbucks,Consumer Discretionary,Restaurants,829224,5810
+SHW,Sherwin-Williams,Materials,Specialty Chemicals,89800,5200
+SJM,J.M. Smucker Company (The),Consumer Staples,Packaged Foods & Meats,91419,2033
+SKYD,Skydance,Communication Services,Movies & Entertainment,2041610,4833
+SLB,Schlumberger,Energy,Oil & Gas Equipment & Services,87347,1389
+SMCI,Supermicro,Information Technology,"Technology Hardware, Storage & Peripherals",1375365,3571
+SN,SharkNinja,Consumer Discretionary,Household Appliances,1957132,3630
+SNA,Snap-on,Industrials,Industrial Machinery & Supplies & Components,91440,3420
+SNDK,Sandisk,Information Technology,"Technology Hardware, Storage & Peripherals",2023554,3572
+SNPS,Synopsys,Information Technology,Application Software,883241,7372
+SO,Southern Company,Utilities,Electric Utilities,92122,4911
+SOLV,Solventum,Health Care,Health Care Technology,1964738,3841
+SPG,Simon Property Group,Real Estate,Retail REITs,1063761,6798
+SRE,Sempra,Utilities,Multi-Utilities,1032208,4932
+STE,Steris,Health Care,Health Care Equipment,1757898,3842
+STLD,Steel Dynamics,Materials,Steel,1022671,3312
+STX,Seagate Technology,Information Technology,"Technology Hardware, Storage & Peripherals",1137789,3572
+STZ,Constellation Brands,Consumer Staples,Distillers & Vintners,16918,2080
+SW,Smurfit Westrock,Materials,Paper & Plastic Packaging Products & Materials,2005951,2650
+SWK,Stanley Black & Decker,Industrials,Industrial Machinery & Supplies & Components,93556,3420
+SWKS,Skyworks Solutions,Information Technology,Semiconductors,4127,3674
+SYK,Stryker Corporation,Health Care,Health Care Equipment,310764,3841
+SYY,Sysco,Consumer Staples,Food Distributors,96021,5140
+T,AT&T,Communication Services,Integrated Telecommunication Services,732717,4813
+TDG,TransDigm Group,Industrials,Aerospace & Defense,1260221,3728
+TDY,Teledyne Technologies,Information Technology,Electronic Equipment & Instruments,1094285,3812
+TEL,TE Connectivity,Information Technology,Electronic Manufacturing Services,1385157,5065
+TER,Teradyne,Information Technology,Semiconductor Materials & Equipment,97210,3825
+TGT,Target Corporation,Consumer Staples,Consumer Staples Merchandise Retail,27419,5331
+TJX,TJX Companies,Consumer Discretionary,Apparel Retail,109198,5651
+TKO,TKO Group Holdings,Communication Services,Movies & Entertainment,1973266,7900
+TMO,Thermo Fisher Scientific,Health Care,Life Sciences Tools & Services,97745,3829
+TMUS,T-Mobile US,Communication Services,Wireless Telecommunication Services,1283699,4812
+TPL,Texas Pacific Land Corporation,Energy,Oil & Gas Exploration & Production,1811074,6792
+TPR,"Tapestry, Inc.",Consumer Discretionary,"Apparel, Accessories & Luxury Goods",1116132,3100
+TRGP,Targa Resources,Energy,Oil & Gas Storage & Transportation,1389170,4922
+TRMB,Trimble Inc.,Information Technology,Application Software,864749,3829
+TSCO,Tractor Supply,Consumer Discretionary,Other Specialty Retail,916365,5200
+TSLA,"Tesla, Inc.",Consumer Discretionary,Automobile Manufacturers,1318605,3711
+TSN,Tyson Foods,Consumer Staples,Packaged Foods & Meats,100493,2015
+TT,Trane Technologies,Industrials,Building Products,1466258,3822
+TTWO,Take-Two Interactive,Communication Services,Interactive Home Entertainment,946581,7372
+TWLO,Twilio,Information Technology,Systems Software,1447669,7372
+TXN,Texas Instruments,Information Technology,Semiconductors,97476,3674
+TXT,Textron,Industrials,Aerospace & Defense,217346,3720
+TYL,Tyler Technologies,Information Technology,Application Software,860731,7372
+UAL,United Airlines Holdings,Industrials,Passenger Airlines,100517,4512
+UBER,Uber,Industrials,Passenger Ground Transportation,1543151,7389
+UDR,"UDR, Inc.",Real Estate,Multi-Family Residential REITs,74208,6798
+UHS,Universal Health Services,Health Care,Health Care Facilities,352915,8062
+ULTA,Ulta Beauty,Consumer Discretionary,Other Specialty Retail,1403568,5990
+UNH,UnitedHealth Group,Health Care,Managed Health Care,731766,6324
+UNP,Union Pacific Corporation,Industrials,Rail Transportation,100885,4011
+UPS,United Parcel Service,Industrials,Air Freight & Logistics,1090727,4210
+URI,United Rentals,Industrials,Trading Companies & Distributors,1067701,7359
+VEEV,Veeva Systems,Health Care,Health Care Technology,1393052,7372
+VICI,Vici Properties,Real Estate,Hotel & Resort REITs,1705696,6798
+VLO,Valero Energy,Energy,Oil & Gas Refining & Marketing,1035002,2911
+VLTO,Veralto,Industrials,Environmental & Facilities Services,1967680,3825
+VMC,Vulcan Materials Company,Materials,Construction Materials,1396009,1400
+VMRK,Vivmark Residential,Real Estate,Multi-Family Residential REITs,906107,6798
+VRSK,Verisk Analytics,Industrials,Research & Consulting Services,1442145,7374
+VRSN,Verisign,Information Technology,Internet Services & Infrastructure,1014473,7371
+VRT,Vertiv,Industrials,Electrical Components & Equipment,1674101,3679
+VRTX,Vertex Pharmaceuticals,Health Care,Biotechnology,875320,2834
+VST,Vistra Corp.,Utilities,Electric Utilities,1692819,4911
+VTR,Ventas,Real Estate,Health Care REITs,740260,6798
+VTRS,Viatris,Health Care,Pharmaceuticals,1792044,2834
+VYLR,Vylor,Consumer Staples,Agricultural Products & Services,2128626,100
+VZ,Verizon,Communication Services,Integrated Telecommunication Services,732712,4813
+WAB,Wabtec,Industrials,Construction Machinery & Heavy Transportation Equipment,943452,3743
+WAT,Waters Corporation,Health Care,Life Sciences Tools & Services,1000697,3826
+WDAY,"Workday, Inc.",Information Technology,Application Software,1327811,7374
+WDC,Western Digital,Information Technology,"Technology Hardware, Storage & Peripherals",106040,3572
+WEC,WEC Energy Group,Utilities,Electric Utilities,783325,4931
+WELL,Welltower,Real Estate,Health Care REITs,766704,6798
+WM,Waste Management,Industrials,Environmental & Facilities Services,823768,4953
+WMB,Williams Companies,Energy,Oil & Gas Storage & Transportation,107263,4922
+WMT,Walmart,Consumer Staples,Consumer Staples Merchandise Retail,104169,5331
+WSM,"Williams-Sonoma, Inc.",Consumer Discretionary,Homefurnishing Retail,719955,5700
+WST,West Pharmaceutical Services,Health Care,Health Care Supplies,105770,3841
+WY,Weyerhaeuser,Real Estate,Timber REITs,106535,6798
+WYNN,Wynn Resorts,Consumer Discretionary,Casinos & Gaming,1174922,7011
+XEL,Xcel Energy,Utilities,Multi-Utilities,72903,4931
+XOM,ExxonMobil,Energy,Integrated Oil & Gas,2115436,2911
+XYL,Xylem Inc.,Industrials,Industrial Machinery & Supplies & Components,1524472,3561
+YUM,Yum! Brands,Consumer Discretionary,Restaurants,1041061,5812
+ZBH,Zimmer Biomet,Health Care,Health Care Equipment,1136869,3842
+ZBRA,Zebra Technologies,Information Technology,Electronic Equipment & Instruments,877212,3560
+ZTS,Zoetis,Health Care,Pharmaceuticals,1555280,2834

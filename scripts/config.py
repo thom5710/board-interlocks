@@ -44,21 +44,20 @@ ACTIVE_MONTHS = 15
 # repo ever holds a bank's name.
 # ---------------------------------------------------------------------------
 EXCLUDED_GICS_SECTORS = {"Financials"}
-EXCLUDED_SIC_RANGE = (6000, 6799)  # SIC Division H minus real estate below
-# Real estate (SIC 6500-6553) and REITs (6798) are not financial institutions,
-# but SIC 6798 sits inside the range above. GICS already files REITs under
-# "Real Estate", so we let REITs through explicitly.
-SIC_ALLOW_INSIDE_RANGE = set(range(6500, 6554)) | {6798}
+# SIC backstop for banks and lenders that GICS might file elsewhere:
+# 6000-6299 = depository institutions, credit, brokers and dealers;
+# 6712 = bank holding companies. Insurance and real-estate SIC codes are left
+# to GICS on purpose: the S&P's large health insurers carry SIC 6324 (health
+# plans) and are Health Care companies, not financial institutions.
+EXCLUDED_SIC_RANGES = [(6000, 6299), (6712, 6712)]
 
 
 def is_financial(gics_sector: str | None, sic: int | None) -> tuple[bool, str]:
     """Return (excluded?, reason). Reason is logged as a count, never a name."""
     if gics_sector and gics_sector.strip() in EXCLUDED_GICS_SECTORS:
         return True, "gics_financials"
-    if sic is not None:
-        lo, hi = EXCLUDED_SIC_RANGE
-        if lo <= sic <= hi and sic not in SIC_ALLOW_INSIDE_RANGE:
-            return True, "sic_6000_6799"
+    if sic is not None and any(lo <= sic <= hi for lo, hi in EXCLUDED_SIC_RANGES):
+        return True, "sic_bank_or_lender"
     return False, ""
 
 
@@ -68,9 +67,14 @@ def is_financial(gics_sector: str | None, sic: int | None) -> tuple[bool, str]:
 # ---------------------------------------------------------------------------
 def sec_headers() -> dict[str, str]:
     ua = os.environ.get("SEC_USER_AGENT")
+    # Fallback: one line in ~/.sec_user_agent, so it works in any shell.
+    agent_file = Path.home() / ".sec_user_agent"
+    if not ua and agent_file.exists():
+        ua = agent_file.read_text().strip()
     if not ua:
         raise SystemExit(
-            'Set SEC_USER_AGENT first, e.g. export SEC_USER_AGENT="Jane Doe jane@example.com"'
+            'Set SEC_USER_AGENT first, e.g. export SEC_USER_AGENT="Jane Doe jane@example.com" '
+            "(or put that text in ~/.sec_user_agent)"
         )
     return {"User-Agent": ua, "Accept-Encoding": "gzip, deflate"}
 

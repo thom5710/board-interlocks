@@ -34,6 +34,7 @@ import make_fixture  # noqa: E402
     ("Information Technology", 6199, True),  # finance services SIC
     ("Real Estate", 6798, False),        # REITs are not financial institutions
     ("Real Estate", 6512, False),        # property operators
+    ("Health Care", 6324, False),        # health plans are Health Care, not lenders
     ("Health Care", 2834, False),
     ("Utilities", None, False),
 ])

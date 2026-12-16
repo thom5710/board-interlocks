@@ -12,7 +12,7 @@ How tightly are large U.S. non-financial companies linked through shared directo
 | S&P 500 constituents (snapshot, used only to define the company set) | [Wikipedia list](https://en.wikipedia.org/wiki/List_of_S%26P_500_companies) | _YYYY-MM-DD_ | ~500 companies, _N_ kept |
 | EDGAR submissions API (SIC code per company) | [data.sec.gov](https://www.sec.gov/search-filings/edgar-application-programming-interfaces) | _YYYY-MM-DD_ | one call per company |
 
-**Left out on purpose:** banks and every other financial company. A company is dropped if its GICS sector is Financials or its SIC code is 6000 to 6799 (REITs and real estate stay in). The filter runs in memory before anything is saved, so no file in this repo names a bank. See `data/reference/universe_summary.json` for counts.
+**Left out on purpose:** banks and every other financial company. A company is dropped if its GICS sector is Financials or its SIC code marks it as a bank, lender or broker (6000 to 6299, or 6712 for bank holding companies). The filter runs in memory before anything is saved, so no file in this repo names a bank. See `data/reference/universe_summary.json` for counts.
 
 ## 3. Approach
 
