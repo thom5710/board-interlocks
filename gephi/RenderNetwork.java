@@ -97,7 +97,7 @@ public class RenderNetwork {
             Object c = n.getAttribute(cCol);
             n.setColor(palette.getOrDefault(c == null ? "" : c.toString(), other));
             double s = maxS > 0 ? num(n.getAttribute(sCol)) / maxS : 0;
-            n.setSize((float) (6 + 34 * Math.sqrt(s)));  // sqrt so area tracks the value
+            n.setSize((float) (3 + 22 * Math.sqrt(s)));  // sqrt so area tracks the value
         }
 
         ForceAtlas2 fa = new ForceAtlas2(null);
@@ -118,6 +118,24 @@ public class RenderNetwork {
         // Laid-out GEXF keeps every label; the web version reads it.
         ec.exportFile(new File(out + "_layout.gexf"));
 
+        // The static image shows the main cluster only. Small side groups drift
+        // far out under LinLog and shrink everything else to specks; the web
+        // map and the GEXF above still have them.
+        keepLargestComponent(g);
+        System.out.println("PNG shows main cluster: " + g.getNodeCount() + " nodes");
+        // LinLog spreads the layout over a huge area, so the dots render as
+        // specks. Rescale positions to a fixed extent so dot sizes read.
+        double cx = 0, cy = 0;
+        for (Node n : g.getNodes()) { cx += n.x(); cy += n.y(); }
+        cx /= g.getNodeCount(); cy /= g.getNodeCount();
+        double maxR = 1e-9;
+        for (Node n : g.getNodes()) maxR = Math.max(maxR, Math.hypot(n.x() - cx, n.y() - cy));
+        double k = 1000.0 / maxR;
+        for (Node n : g.getNodes()) {
+            n.setX((float) ((n.x() - cx) * k));
+            n.setY((float) ((n.y() - cy) * k));
+        }
+
         // For the static image, label only the top N by the size attribute.
         List<Node> nodes = new ArrayList<>(List.of(g.getNodes().toArray()));
         nodes.sort(Comparator.comparingDouble((Node n) -> num(n.getAttribute(sCol))).reversed());
@@ -127,7 +145,7 @@ public class RenderNetwork {
         pm.getProperties().putValue(PreviewProperty.BACKGROUND_COLOR, Color.WHITE);
         pm.getProperties().putValue(PreviewProperty.SHOW_NODE_LABELS, Boolean.TRUE);
         pm.getProperties().putValue(PreviewProperty.NODE_LABEL_PROPORTIONAL_SIZE, Boolean.FALSE);
-        pm.getProperties().putValue(PreviewProperty.NODE_LABEL_FONT, new Font("SansSerif", Font.PLAIN, 30));
+        pm.getProperties().putValue(PreviewProperty.NODE_LABEL_FONT, new Font("SansSerif", Font.BOLD, 30));
         pm.getProperties().putValue(PreviewProperty.NODE_LABEL_OUTLINE_SIZE, 6f);
         pm.getProperties().putValue(PreviewProperty.NODE_LABEL_OUTLINE_COLOR,
                 new org.gephi.preview.types.DependantColor(Color.WHITE));
@@ -151,6 +169,26 @@ public class RenderNetwork {
         pc.saveProject(pc.getCurrentProject(), new File(out + ".gephi"));
         System.out.println("Wrote " + out + ".png, _layout.gexf, .gephi");
         System.exit(0);
+    }
+
+    private static void keepLargestComponent(UndirectedGraph g) {
+        java.util.Set<Node> seen = new java.util.HashSet<>();
+        List<Node> best = new ArrayList<>();
+        for (Node start : g.getNodes().toArray()) {
+            if (seen.contains(start)) continue;
+            List<Node> comp = new ArrayList<>();
+            java.util.ArrayDeque<Node> q = new java.util.ArrayDeque<>();
+            q.add(start); seen.add(start);
+            while (!q.isEmpty()) {
+                Node n = q.poll(); comp.add(n);
+                for (Node m : g.getNeighbors(n).toArray()) if (seen.add(m)) q.add(m);
+            }
+            if (comp.size() > best.size()) best = comp;
+        }
+        java.util.Set<Node> keep = new java.util.HashSet<>(best);
+        List<Node> drop = new ArrayList<>();
+        for (Node n : g.getNodes().toArray()) if (!keep.contains(n)) drop.add(n);
+        g.removeAllNodes(drop);
     }
 
     /** GEXF from networkx uses numeric attribute ids, so match on the title. */

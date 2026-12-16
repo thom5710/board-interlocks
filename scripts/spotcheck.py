@@ -20,6 +20,7 @@ from __future__ import annotations
 
 import argparse
 import html
+import unicodedata
 import re
 import time
 
@@ -55,15 +56,31 @@ def latest_proxy(cik: int, headers: dict) -> tuple[str, str, str] | None:
     return None
 
 
+def fold(s: str) -> str:
+    """Uppercase letters only: drops accents, apostrophes and spaces, so
+    "O'Connell", "OConnell" and "Botín" vs "BOTIN" compare equal."""
+    s = unicodedata.normalize("NFKD", s)
+    return re.sub(r"[^A-Z]", "", s.encode("ascii", "ignore").decode().upper())
+
+
 def proxy_text(path) -> str:
     raw = path.read_text(errors="ignore")
-    text = re.sub(r"<[^>]+>", " ", raw)
-    return re.sub(r"\s+", " ", html.unescape(text)).upper()
+    return fold(html.unescape(re.sub(r"<[^>]+>", " ", raw)))
 
 
 def last_name(raw_name: str) -> str:
     # SEC stores "LAST FIRST MIDDLE"; the first token is the surname
-    return re.sub(r"[^A-Z\-']", "", raw_name.split()[0].upper())
+    return fold(raw_name.split()[0])
+
+
+def name_in(raw_name: str, text: str) -> bool:
+    """Surname match, or the filing's last name token (a maiden or second
+    surname: the SEC has "Whiteford Grace Puma" where the proxy says
+    "Grace Puma")."""
+    if last_name(raw_name) in text:
+        return True
+    tail = fold(re.sub(r"/.*", "", raw_name).split()[-1])
+    return len(tail) >= 4 and tail in text
 
 
 def main() -> None:
@@ -102,7 +119,7 @@ def main() -> None:
         text = proxy_text(path)
         mine = seats.loc[seats["issuer_cik"] == c.issuer_cik, "owner_cik"]
         names = [people.at[o, "owner_name_raw"] for o in mine]
-        missing = [n for n in names if last_name(n) not in text]
+        missing = [n for n in names if not name_in(n, text)]
         rows.append({
             "ticker": c.ticker, "company": c.company, "sector": c.gics_sector,
             "proxy_filing_date": date, "proxy_url": url,

@@ -1,0 +1,76 @@
+{
+  "window_quarters": [
+    "2024q4",
+    "2025q1",
+    "2025q2",
+    "2025q3",
+    "2025q4",
+    "2026q1",
+    "2026q2",
+    "2026q3"
+  ],
+  "active_months": 15,
+  "people_found": 3928,
+  "people_on_2plus_boards": 642,
+  "max_boards_one_person": 4,
+  "communities": 52,
+  "modularity": 0.5884,
+  "real_vs_random": {
+    "companies": {
+      "real": 421,
+      "random_mean": 421.0,
+      "random_sd": 0.0,
+      "ratio_real_to_random": 1.0,
+      "z_score": null,
+      "empirical_p": 1.0
+    },
+    "links": {
+      "real": 797,
+      "random_mean": 822.037,
+      "random_sd": 2.6504,
+      "ratio_real_to_random": 0.97,
+      "z_score": -9.45,
+      "empirical_p": 0.0
+    },
+    "isolated_share": {
+      "real": 0.0808,
+      "random_mean": 0.028,
+      "random_sd": 0.0076,
+      "ratio_real_to_random": 2.882,
+      "z_score": 6.95,
+      "empirical_p": 0.0
+    },
+    "largest_component_share": {
+      "real": 0.8931,
+      "random_mean": 0.9683,
+      "random_sd": 0.0084,
+      "ratio_real_to_random": 0.922,
+      "z_score": -8.93,
+      "empirical_p": 0.0
+    },
+    "avg_clustering": {
+      "real": 0.1077,
+      "random_mean": 0.0967,
+      "random_sd": 0.0074,
+      "ratio_real_to_random": 1.113,
+      "z_score": 1.49,
+      "empirical_p": 0.059
+    },
+    "same_sector_link_share": {
+      "real": 0.325,
+      "random_mean": 0.1227,
+      "random_sd": 0.0112,
+      "ratio_real_to_random": 2.649,
+      "z_score": 18.08,
+      "empirical_p": 0.0
+    },
+    "mean_degree": {
+      "real": 3.7862,
+      "random_mean": 3.9052,
+      "random_sd": 0.0126,
+      "ratio_real_to_random": 0.97,
+      "z_score": -9.45,
+      "empirical_p": 0.0
+    }
+  }
+}

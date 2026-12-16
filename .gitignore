@@ -16,3 +16,6 @@ __pycache__/
 _private/
 SCOPE.md
 .tools/
+
+# Gephi writes an unframed PNG; the framed copy is in outputs/figures
+outputs/gephi/*.png

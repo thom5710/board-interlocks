@@ -12,13 +12,15 @@ make render
 2. Runs Modularity with edge weights (resolution 1.0).
 3. Runs ForceAtlas2 in LinLog mode (scaling 10, gravity 1, Barnes-Hut on) for 3,000 rounds, then 500 more with Prevent Overlap.
 4. Colors companies by GICS sector (the seven largest sectors get colors, the rest gray) and sizes them by betweenness.
-5. Labels the top 25 by betweenness and exports a 3600 px PNG, a laid-out GEXF and a `.gephi` project file.
+5. Saves the laid-out GEXF with every linked company (the web map reads this one).
+6. For the image, keeps only the main cluster and rescales it to fill the frame. LinLog pushes the small side groups far out, and with them in the picture every dot shrinks to a speck.
+7. Labels the top 25 by betweenness and exports a 3600 px PNG and a `.gephi` project file (main cluster only).
 
 The same steps run on the director network (people on two or more boards), colored by the number of boards they hold.
 
 ## Opening it in the Gephi app
 
-`outputs/gephi/company_network.gephi` opens in Gephi 0.10+ with the layout and colors in place, if I want to adjust anything by hand. Good things to look at there:
+`outputs/gephi/company_network.gephi` opens in Gephi 0.10+ with the layout and colors in place, if I want to adjust anything by hand. It holds the main cluster only; `company_network_layout.gexf` has every linked company. Good things to look at there:
 
 - Whether communities (Statistics > Modularity, then color by Modularity Class) follow sectors.
 - Bridge companies: high betweenness, often with only a few links.

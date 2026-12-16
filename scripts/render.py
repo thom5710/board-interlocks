@@ -163,10 +163,11 @@ def main() -> None:
     run_gephi(jar, classes, config.GEPHI / "company_network.gexf", out, "sector", "betweenness",
               25, palette)
     n_linked, n_all = len(linked), g.number_of_nodes()
+    giant = max(nx.connected_components(g), key=len)
     frame(out.with_suffix(".png"), config.FIGURES / "network_gephi.png",
           "How S&P 500 companies are linked through shared directors",
-          f"{n_linked} of {n_all} non-financial companies share at least one director with another; "
-          f"{rvr['links']['real']:.0f} links. Dot size = betweenness. Labels: top 25.",
+          f"The main cluster: {len(giant)} of {n_all} non-financial companies, all reachable from each other "
+          f"through shared directors. Dot size = betweenness. Labels: top 25.",
           [tuple(x) for x in legend], "GICS sector",
           f"Source: SEC Forms 3/4/5, {window}. Layout: Gephi ForceAtlas2 (LinLog).")
 
@@ -179,7 +180,8 @@ def main() -> None:
         counts = sorted({str(d["n_boards"]) for _, d in dg.nodes(data=True)}, key=int)
         frame(dout.with_suffix(".png"), config.FIGURES / "director_network_gephi.png",
               "The directors who connect the boards",
-              f"{dg.number_of_nodes()} people who sit on two or more of these boards. "
+              f"{len(max(nx.connected_components(dg), key=len))} of the {dg.number_of_nodes()} people who sit on two or more "
+              "of these boards (the main cluster). "
               "A line means they share a board. Labels: top 20 by betweenness.",
               [(f"{c} boards", BOARD_COLORS.get(c, "#082f60")) for c in counts], "Boards held",
               f"Source: SEC Forms 3/4/5, {window}. Layout: Gephi ForceAtlas2 (LinLog).")
